@@ -50,3 +50,4 @@ export const articleData: ArticleData = {
   sourceUrl: "https://www.npr.org/2026/06/02/nx-s1-5843371/george-santos-kalshi-insider-trading-investigation",
   sourceName: "NPR",
 };
+// fix later
